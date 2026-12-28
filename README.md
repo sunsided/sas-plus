@@ -10,7 +10,7 @@
 
 SAS+ / finite-domain planning tasks for Rust, **compatible with Fast Downward's translator**.
 
-Part of the [planning and search crates](https://sunsided.github.io/planning-and-search/); see also this crate's [overview page](https://sunsided.github.io/planning-and-search/crates/sas-plus/).
+Part of the [planning and search crates](https://planningandsearch.rs/); see also this crate's [overview page](https://planningandsearch.rs/crates/sas-plus/).
 
 ## What is SAS+?
 
